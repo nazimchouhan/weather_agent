@@ -1,0 +1,16 @@
+{
+  "name": "weather_agent",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "index.js"
+  },
+  "dependencies": {
+    "openai": "^6.13.0",
+    "readline-sync": "^1.4.10"
+  }
+}
